@@ -1,5 +1,7 @@
 ## Welcome to the DSF_Fall2023 wiki!
 
+<!-- This is commented out. -->
+
 Site for common license [images](https://commons.wikimedia.org/wiki/Main_Page)
 
 ![Running water](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Breil-Brigels%2C_Lag_da_Breil-_Flem._23-09-2022._%28d.j.b%29_04.jpg/1200px-Breil-Brigels%2C_Lag_da_Breil-_Flem._23-09-2022._%28d.j.b%29_04.jpg?20221220071714)
