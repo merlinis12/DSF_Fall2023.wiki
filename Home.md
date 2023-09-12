@@ -6,6 +6,8 @@ Site for common license [images](https://commons.wikimedia.org/wiki/Main_Page)
 
 (Image credit CC [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Breil-Brigels,_Lag_da_Breil-_Flem._23-09-2022._(d.j.b)_04.jpg) )
 
+``` ![Text}(URL Address) <- Adding image```
+
 
 
 ***
