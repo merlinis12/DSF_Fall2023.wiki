@@ -13,6 +13,8 @@ Site for common license [images](https://commons.wikimedia.org/wiki/Main_Page)
 
 
 ***
+
+### Section 1
 Here are the Learning Logs from the DSF Fall 2023 Program.
 
 This is a **weekly Log**, so there is an entry _every week_.
@@ -26,7 +28,8 @@ This is a **weekly Log**, so there is an entry _every week_.
 
 ***
 
-
+### Section 2
+Own picture
 ![](https://github.com/merlinis12/DSF_Fall2023/blob/main/images/Screenshot%202023-05-31%20091341.png?raw=true)
 
 ***
