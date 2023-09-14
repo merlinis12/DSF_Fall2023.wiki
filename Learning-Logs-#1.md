@@ -18,8 +18,14 @@ Here is how the **rose/bud/thorn** learning model works:
 ### Rose:
 The highlight from the previous FOSS session, such as something you found particularly interesting. This could also be something you're excited to implement now.
 
+- FOSS session 1 was about **Open Science** and has been openminded: I thought I knew the meaning of Open Science, but I was wrong. Before session 1, open science to me was related _only_ to open data and open methodology in order to guarantee the reproducibility of a study. I found extremely interesting to discover the spectrum of the open science and everything that you need as a mean but also as a knowledge to actually do open science. 
+- The Open Educational Resources Pillars was the most interesting one: I already knew that the internet provides lot of open source material, but now I can access a list of all educational website and free tools that could support my research.
+
+
 ### Bud:
 Something that you are looking forward to digging into deeper. This could also include ideas on how to apply concepts to your research in the future.
+
+- Honestly, I am looking forward to work more on GitHub to apply the concepts of open science that we have learned.
 
 ### Thorn:
 Something that was challenging that could be worked on, such as anything that wasn't 100% clear and could be elaborated on. Any sticking points should be addressed here.
@@ -30,4 +36,4 @@ Write anything that you think would be important for YOU later on.
 ****
 
 DSF Fall 2023
-Last update: 09/12/2023
+Last update: 09/14/2023
