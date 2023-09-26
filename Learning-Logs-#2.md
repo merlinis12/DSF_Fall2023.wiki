@@ -1,4 +1,4 @@
-# DSF Fall 2023 Learner Log Entry #1
+# DSF Fall 2023 Learner Log Entry #2
 
 ## Prompts
 Following the [Rose/Bud/Thorn model](https://stormboard.com/blog/how-to-use-the-rose-bud-and-thorn-design-thinking-template):
