@@ -31,7 +31,7 @@ Something that you are looking forward to digging into deeper. This could also i
 ### Thorn:
 Something that was challenging that could be worked on, such as anything that wasn't 100% clear and could be elaborated on. Any sticking points should be addressed here.
 
-- In session 6 tutorial, we experienced how difficult git implementation can be and how also the 'most experienced' instructors can sometimes do not understand the errors. This fact reassured me on one hand, on the other it scared me a little bit.
+- In session 6 tutorial, we experienced how difficult git implementation can be and how also the 'most experienced' instructors can sometimes do not understand the errors. This fact reassured me on one hand, on the other it scared me a little bit. But I think that the more experience you have, the more awareness you develop to face any problems.
 ****
 
 DSF Fall 2023
